@@ -17,3 +17,15 @@ Inget speciellt, skissfasen är inte särskilt teknisk.
 
 Vad ska jag göra nästa gång?
 Börja webbutveckla, främst arbeta med filstruktur/stasis och eventuellt börja på layouten.
+
+# 2019-04-25
+Vad gick bra?
+Jag skapade index.html för mobil den är nästan helt färdig. Eftersom jag har gjort en så fullständig och detaljerad skiss var det väldigt lätt för mig att börja utveckla. Jag kände att jag visste hur jag skulle göra allting vilket var skönt.
+
+Vad gick dåligt?
+På grund av att min mobila sida och min desktop-sida är så annorlunda kommer det att vara väldigt många element som har display:none osv. Det är inget problem, men det var inte riktigt något jag var beredd på när jag gick in i projektet. Mitt index.html dokument kommer på grund av detta bli väldigt stort.
+
+Min stasis funkar inte så jag valde att inte använda det. Anledningen det inte funkar är för att min public-mapp är adminstatorskyddad(?), så varje gång jag spara försöker stasis ta bort mappen och göra en ny, men det går inte för man behöver adminstratörrättigheter.
+
+Vad ska jag göra nästa gång?
+Fortsätta webbutveckla, försöka implementera den "flytande" funktionen.
