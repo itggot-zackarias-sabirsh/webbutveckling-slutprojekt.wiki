@@ -37,5 +37,7 @@ Jag har implementerat den flytande funktionen för mobil. Jag skrev en javascrip
 Vad gick dåligt?
 Jag hade lite problem med förflyttnignen av sidan. Jag vill inte att headern förflyttas, men menyalternativen måste ju ändras, så jag skrev en javascriptfunktion som ändrade innerHTML till de korrekta menyalternativen.
 
+Jag lade även märke till att min andel HTML i repositoryt var väldigt stort, det beror dels på att jag har falt att implementera den här flytande funktionen, men också för att jag har väldigt mycket långa länkar.
+
 Vad ska jag göra nästa gång?
 Till nästa gång kommer jag förhoppningsvis att ha gjort klart den mobila versionen helt så att jag kan börja på desktop.
