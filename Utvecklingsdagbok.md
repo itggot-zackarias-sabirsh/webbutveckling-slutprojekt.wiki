@@ -29,3 +29,13 @@ Min stasis funkar inte så jag valde att inte använda det. Anledningen det inte
 
 Vad ska jag göra nästa gång?
 Fortsätta webbutveckla, försöka implementera den "flytande" funktionen.
+
+# 2019-05-02
+Vad gick bra?
+Jag har implementerat den flytande funktionen för mobil. Jag skrev en javascriptfunction som förflyttade en andra "Main". För övrig är mobila sidan nästan helt klar, med fungerande länkar och färdiga, optimerade, bilder.
+
+Vad gick dåligt?
+Jag hade lite problem med förflyttnignen av sidan. Jag vill inte att headern förflyttas, men menyalternativen måste ju ändras, så jag skrev en javascriptfunktion som ändrade innerHTML till de korrekta menyalternativen.
+
+Vad ska jag göra nästa gång?
+Till nästa gång kommer jag förhoppningsvis att ha gjort klart den mobila versionen helt så att jag kan börja på desktop.
