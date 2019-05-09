@@ -41,3 +41,13 @@ Jag lade även märke till att min andel HTML i repositoryt var väldigt stort, 
 
 Vad ska jag göra nästa gång?
 Till nästa gång kommer jag förhoppningsvis att ha gjort klart den mobila versionen helt så att jag kan börja på desktop.
+
+# 2019-05-02
+Vad gick bra?
+Den mobila versionen är nu helt klar. Jag har spenderat mycket tid idag till att optimera bilder till dekstop. Jag ändrade även lite konceptet av den flytande funktionen, istället för att menyalternativen byter innerHTML kommer det att finnas pilar som leder till sidor till vänster/höger. 
+
+Vad gick dåligt?
+Inga större problem.
+
+Vad ska jag göra nästa gång?
+I helgen kommer jag att göra klart desktop, troligtvis kommer min andel css fortfarande vara rätt så liten, och det beror helt enkelt på att den min index.html är väldigt stor. Sen kommer jag dessutom, i desktopverionen, ha flera olika html dokument att länka mellan.
