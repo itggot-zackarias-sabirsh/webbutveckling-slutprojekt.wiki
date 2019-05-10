@@ -42,7 +42,7 @@ Jag lade även märke till att min andel HTML i repositoryt var väldigt stort, 
 Vad ska jag göra nästa gång?
 Till nästa gång kommer jag förhoppningsvis att ha gjort klart den mobila versionen helt så att jag kan börja på desktop.
 
-# 2019-05-02
+# 2019-05-09
 Vad gick bra?
 Den mobila versionen är nu helt klar. Jag har spenderat mycket tid idag till att optimera bilder till dekstop. Jag ändrade även lite konceptet av den flytande funktionen, istället för att menyalternativen byter innerHTML kommer det att finnas pilar som leder till sidor till vänster/höger. 
 
@@ -51,3 +51,15 @@ Inga större problem.
 
 Vad ska jag göra nästa gång?
 I helgen kommer jag att göra klart desktop, troligtvis kommer min andel css fortfarande vara rätt så liten, och det beror helt enkelt på att den min index.html är väldigt stor. Sen kommer jag dessutom, i desktopverionen, ha flera olika html dokument att länka mellan.
+
+# 2019-05-10
+Vad gick bra?
+Jag spenderade mycket tid idag åt att förbättra de mediaqueries jag har (göra dem funktionella till alla enheter, inklusive tablets) och även lagt till landscape funktion för mobil. Desktop versionen är även påbörjad.
+
+Nått jag lärde mig var att om man sätter target="_blank" på en länk kommer den öppnas i en ny flik vilket är önskvärt i mitt fall.
+
+Vad gick dåligt?
+Inga större problem.
+
+Vad ska jag göra nästa gång?
+Imorgon kommer jag att göra klart desktop.
