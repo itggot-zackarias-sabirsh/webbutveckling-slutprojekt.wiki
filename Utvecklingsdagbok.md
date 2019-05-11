@@ -10,7 +10,7 @@ Fortsätta skissa. Jag har en idé om att mobile-versionen skall vara "swipable"
 
 # Arbete under Påsklov
 Vad gick bra?
-Jag är mer eller mindre färdig med skissen nu. Jag har gjort två olika skisser. Den första skräpade jag och valde att utveckla den andra då jag tyckte den var snyggare. JAg har även skissat idén för min mobila sida som ska vara mer "flytande."
+Jag är mer eller mindre färdig med skissen nu. Jag har gjort två olika skisser. Den första skräpade jag och valde att utveckla den andra då jag tyckte den var snyggare. Jag har även skissat idén för min mobila sida som ska vara mer "flytande." Jag har designat en logga, den är gjort med en tekning som kallas dubbel exponering vilket innebär att inne i texten finns det en inklippt bild, denna loggan är alltså en kombination av två olika bilder.
 
 Vad gick dåligt?
 Inget speciellt, skissfasen är inte särskilt teknisk.
