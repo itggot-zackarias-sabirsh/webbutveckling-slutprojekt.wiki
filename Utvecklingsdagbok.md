@@ -64,7 +64,7 @@ Inga större problem.
 Vad ska jag göra nästa gång?
 Imorgon kommer jag att göra klart desktop.
 
-# 2019-05-10
+# 2019-05-11 och 2019-05-12
 Vad gick bra?
 Jag ändrade lite bilder så att sidan ser designmässigt snyggare ut. Jag var även noga med att optimera dessa bilder så att de har en rimlig bredd/höjd för den mediaquerien den ligger i. Min andel html är fortfarande rätt så hög trots mina 450 rader CSS. Det beror helt enkelt på att jag har behövt skapa alla desktop sidor, plus att hela mobila versionen ligger på en enda html-fil.
 
