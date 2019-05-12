@@ -3,14 +3,14 @@ Vad gick bra?
 Jag skissade ihop hur sidan skulle se ut, jag hade redan en ungefärlig bild av det. Jag vill att sidan ska vara lättnavigerad, professionell och snygg. Men det jag värderar högst är att den är lättnavigerad då jag vill att användaren lätt kan hitta det den vill. Som artist vill jag ska så liten risk som möjlighet som möjligt för att användaren bestämmer sig för att lämna hemsidan.
 
 Vad gick dåligt?
-Allmänt datorstrul, både XD och Code fryser då och då.
+Lite svårt att komma på en bra skiss, inte riktigt nöjd med det jag gjort än så länge.
 
 Vad ska jag göra nästa gång?
 Fortsätta skissa. Jag har en idé om att mobile-versionen skall vara "swipable". Dvs att istället för att olika menyalternativ länkar till olika .html-sidor, ska sidan bara förskjutas vänster/höger. Däremot kommer desktop-sidan vara statisk och länka till olika .html sidor. Detta ger mig ett bra tillfälle att visa min förstålse för CSS och speciellt Media Queries.
 
 # Arbete under Påsklov
 Vad gick bra?
-Jag är mer eller mindre färdig med skissen nu. Jag har gjort två olika skisser. Den första skräpade jag och valde att utveckla den andra då jag tyckte den var snyggare. Jag har även skissat idén för min mobila sida som ska vara mer "flytande." Jag har designat en logga, den är gjort med en tekning som kallas dubbel exponering vilket innebär att inne i texten finns det en inklippt bild, denna loggan är alltså en kombination av två olika bilder.
+Jag är mer eller mindre färdig med skissen nu. Jag har gjort två olika skisser. Den första skräpade jag och valde att utveckla den andra då jag tyckte den var snyggare. Jag har även skissat idén för min mobila sida som ska vara mer "flytande." Jag har designat en logga, den är gjort med en tekning som kallas dubbel exponering vilket innebär att inne i texten finns det en inklippt bild, **denna loggan är alltså en kombination av två olika bilder.** **Hoppas att detta uppfyller kravet för kombination av två bilder med lagermaskar osv.**
 
 Vad gick dåligt?
 Inget speciellt, skissfasen är inte särskilt teknisk.
@@ -63,3 +63,15 @@ Inga större problem.
 
 Vad ska jag göra nästa gång?
 Imorgon kommer jag att göra klart desktop.
+
+# 2019-05-10
+Vad gick bra?
+Jag ändrade lite bilder så att sidan ser designmässigt snyggare ut. Jag var även noga med att optimera dessa bilder så att de har en rimlig bredd/höjd för den mediaquerien den ligger i. Min andel html är fortfarande rätt så hög trots mina 450 rader CSS. Det beror helt enkelt på att jag har behövt skapa alla desktop sidor, plus att hela mobila versionen ligger på en enda html-fil.
+
+Desktop är även nu helt klar, jag är väldigt nöjd med sidan överlag och kände att jag fick gjort allt jag ville göra.
+
+Vad gick dåligt?
+När jag hade skrivit CSS:en för sidan visade det sig att jag hade varit inzoomad på chrome under hela projektet. Det gjorde att mina mediaqueries inte aktiverades vid den bredden jag specificerat. Så jag fick gå in och ändra bredden så att den var korrekt anpassad till 100% inzoomning.
+
+Vad ska jag göra nästa gång?
+Finns ingen nästa gång, eventuellt komplettering.
