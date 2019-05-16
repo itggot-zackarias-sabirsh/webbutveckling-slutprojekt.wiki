@@ -1,6 +1,6 @@
 # 2019-04-04
 Vad gick bra?
-Jag skissade ihop hur sidan skulle se ut, jag hade redan en ungefärlig bild av det. Jag vill att sidan ska vara lättnavigerad, professionell och snygg. Men det jag värderar högst är att den är lättnavigerad då jag vill att användaren lätt kan hitta det den vill. Som artist vill jag ska så liten risk som möjlighet som möjligt för att användaren bestämmer sig för att lämna hemsidan.
+Jag skissade ihop hur sidan skulle se ut, jag hade redan en ungefärlig bild av det. Jag vill att sidan ska vara lättnavigerad, professionell och snygg. Men det jag värderar högst är att den är lättnavigerad då jag vill att användaren lätt kan hitta det den vill. Som artist vill jag ska så liten risk som möjlighet som möjligt för att användaren bestämmer sig för att lämna hemsidan. Målet med denna sida är att verkligen utmana mig själv och göra något som jag inte riktigt gjort innan.
 
 Vad gick dåligt?
 Lite svårt att komma på en bra skiss, inte riktigt nöjd med det jag gjort än så länge.
